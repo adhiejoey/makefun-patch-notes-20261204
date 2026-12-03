@@ -1,0 +1,1 @@
+v2.0: fixed the bug where Mondays lasted 400 years; nerfed mosquitoes; known issue: humans still haven't read the manual.
